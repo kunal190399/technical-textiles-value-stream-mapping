@@ -1,0 +1,5 @@
+scenario,received,unfinished,floor_median,floor_p90,order_median,order_p90,cohort_order_median,throughput_per_shift,first_pass_pct,floor_wip,planner_backlog,floor_median_reduction_pct,order_median_reduction_pct,cohort_order_median_reduction_pct,min_reduction,max_reduction,target_hits
+Current,79.0,5.0,308.25,398.8,308.25,398.8,313.75,6.583,84.08,4.398,0.0,0.0,0.0,0.0,0.0,0.0,0
+Capped release,79.0,5.0,273.0,300.2,308.25,398.8,313.75,6.583,84.08,3.678,0.705,10.545,0.0,0.0,0.0,0.0,0
+Shorter setup,83.0,1.0,135.0,156.9,135.0,156.9,135.0,6.917,84.337,2.007,0.0,56.365,56.365,57.046,44.89,62.77,20
+Combined,83.0,1.0,135.0,156.9,135.0,156.9,135.0,6.917,84.337,2.007,0.0,56.365,56.365,57.046,44.89,62.77,20

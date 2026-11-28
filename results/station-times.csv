@@ -1,0 +1,12 @@
+station,kind,intervals,total_min
+coating,process,84,3764
+coating,queue,84,19716
+coating,rework,19,352
+coating,setup,84,1998
+fabrication,process,84,2222
+fabrication,queue,84,0
+fabrication,setup,84,336
+planning,release_hold,84,0
+weaving,process,84,2992
+weaving,queue,84,1
+weaving,setup,84,504

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="465" viewBox="0 0 1120 465" role="img"><title>Current state · coated-fabric flow</title><desc>Seed 7   /   Batch 3   /   1 April 2026   /   One equal-sized lot through three staffed stations</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}</style>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8z" fill="#296c67"/></marker></defs>
+<rect x="0" y="0" width="1120" height="465" fill="#eff4f1"/>
+<rect x="0" y="0" width="1120" height="105" fill="#163a39"/>
+<text x="32" y="51" font-size="33" fill="#fff" font-weight="700">Current state · coated-fabric flow</text>
+<text x="33" y="83" font-size="17" fill="#c4e3d7" font-weight="400">Seed 7   /   Batch 3   /   1 April 2026   /   One equal-sized lot through three staffed stations</text>
+<text x="32" y="147" font-size="18" fill="#163a39" font-weight="700">Planning signal</text>
+<text x="208" y="147" font-size="18" fill="#163a39" font-weight="400">Planner releases each arriving order to weaving. FIFO at each handoff.</text>
+<path d="M110 157 V184" fill="none" stroke="#296c67" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="32" y="192" width="323" height="126" fill="#ffffff"/>
+<rect x="32" y="192" width="323" height="6" fill="#3b8376"/>
+<text x="47" y="229" font-size="24" fill="#163a39" font-weight="700">Weaving</text>
+<text x="47" y="260" font-size="18" fill="#163a39" font-weight="400">Entry queue   0 min</text>
+<text x="47" y="291" font-size="17" fill="#163a39" font-weight="400">Setup   6 min     Run   35 min</text>
+<path d="M357 250 h35" fill="none" stroke="#296c67" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="397" y="192" width="323" height="126" fill="#ffffff"/>
+<rect x="397" y="192" width="323" height="6" fill="#cd9557"/>
+<text x="412" y="229" font-size="24" fill="#163a39" font-weight="700">Coating</text>
+<text x="412" y="260" font-size="18" fill="#163a39" font-weight="400">Entry queue   23 min</text>
+<text x="412" y="291" font-size="17" fill="#163a39" font-weight="400">Setup   21 min     Run   40 min</text>
+<path d="M722 250 h35" fill="none" stroke="#296c67" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="762" y="192" width="323" height="126" fill="#ffffff"/>
+<rect x="762" y="192" width="323" height="6" fill="#3b8376"/>
+<text x="777" y="229" font-size="24" fill="#163a39" font-weight="700">Fabrication</text>
+<text x="777" y="260" font-size="18" fill="#163a39" font-weight="400">Entry queue   0 min</text>
+<text x="777" y="291" font-size="17" fill="#163a39" font-weight="400">Setup   4 min     Run   25 min</text>
+<path d="M610 320 v17 h-116 v-16" fill="none" stroke="#296c67" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="386" y="364" font-size="16" fill="#163a39" font-weight="400">Quality check → recoat once · 18 min</text>
+<rect x="32" y="391" width="1053" height="50" fill="#ddebe3"/>
+<text x="48" y="423" font-size="20" fill="#163a39" font-weight="700">Order released 08:09     →     Finished goods received 11:01     ·     172 minutes elapsed</text>
+</svg>
